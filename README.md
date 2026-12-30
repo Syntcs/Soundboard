@@ -45,7 +45,7 @@ Press Ctrl+Alt+O to open the list, then play a sound with 1 to 9. A small card s
 
 ## Checksum (SHA-256)
 
-`7bcf4f827af0bf0fa87fc2d02e61eb1c888879a5ebb645303383048d18810eb1`
+`e23e8b19b49b269a6a64f20627f77b4d80a84e7e621e36fc637bab1785c67455`
 
 ## Third-party components
 
