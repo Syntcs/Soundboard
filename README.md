@@ -2,7 +2,7 @@
 
 A soundboard for Windows 10 and 11 (64-bit). Play sounds with hotkeys, and other players hear them in the game through a virtual microphone, together with your voice.
 
-<a href="https://github.com/Syntcs/Soundboard/releases/latest/download/Soundboard.exe"><img src="images/download.svg" width="440" alt="Download here: Soundboard.exe for Windows 10 and 11"></a>
+<p align="center"><a href="https://github.com/Syntcs/Soundboard/releases/latest/download/Soundboard.exe"><img src="images/download.svg" width="440" alt="Download here: Soundboard.exe for Windows 10 and 11"></a></p>
 
 ![Main window with sound tiles, categories and volume controls](images/main.png)
 
