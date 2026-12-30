@@ -6,11 +6,9 @@ A soundboard for Windows 10 and 11 (64-bit). Play sounds with hotkeys, and other
 
 ![Main window with sound tiles, categories and volume controls](images/main.png)
 
-> The app itself is currently in German only.
-
 ## Setup
 
-1. Put `Soundboard.exe` in its own folder and start it. There is nothing to install. Your settings and sounds are stored next to it in `SoundboardDaten`.
+1. Put `Soundboard.exe` in its own folder and start it. There is nothing to install. Your settings and sounds are stored next to it in `SoundboardData`.
 2. Windows may show a warning on first start because the file is not signed. Click "More info", then "Run anyway".
 3. You need a virtual microphone: either the "Steam Streaming Microphone" (comes with Steam Remote Play) or [VB-CABLE](https://vb-audio.com/Cable/).
 4. In your game, select the microphone shown at the top right of the soundboard. Keep your normal microphone in Discord.
@@ -47,11 +45,11 @@ Press Ctrl+Alt+O to open the list, then play a sound with 1 to 9. A small card s
 
 ## Checksum (SHA-256)
 
-`76eaaea5d7fb87aa55ace3c75e6e09f030d90d4bcef631f2cc75c6c13de857d8`
+`f397a2ba91a3a83bc6ffdc7eca9438a5ebdb01ecd1ef3e07ef128dca4989ff68`
 
 ## Third-party components
 
-See [Lizenzen.txt](Lizenzen.txt) for the licenses.
+See [Licenses.txt](Licenses.txt) for the licenses.
 
 ## Notes
 

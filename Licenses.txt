@@ -1,7 +1,7 @@
-﻿Das Soundboard benutzt diese fremden Bausteine:
+﻿The soundboard uses these third-party components:
 
 ======================================================================
-DeepFilterNet 0.5.6 (Rauschunterdrückung, deep_filter.dll) - https://github.com/Rikorose/DeepFilterNet
+DeepFilterNet 0.5.6 (noise suppression, deep_filter.dll) - https://github.com/Rikorose/DeepFilterNet
 ======================================================================
 The MIT License (MIT)
 Copyright (c) 2021 Hendrik Schröter
@@ -86,4 +86,4 @@ A "contributor" is any person that distributes its contribution under this licen
 ======================================================================
 vcruntime140.dll
 ======================================================================
-Microsoft Visual C++ Runtime, weitergegeben als Redistributable von Visual Studio.
+Microsoft Visual C++ Runtime, distributed as a Visual Studio redistributable.
