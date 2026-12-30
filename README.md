@@ -2,7 +2,7 @@
 
 A soundboard for Windows 10 and 11 (64-bit). Play sounds with hotkeys, and other players hear them in the game through a virtual microphone, together with your voice.
 
-**[Download Soundboard.exe](https://github.com/Syntcs/Soundboard/releases/latest/download/Soundboard.exe)**
+<a href="https://github.com/Syntcs/Soundboard/releases/latest/download/Soundboard.exe"><img src="images/download.svg" width="440" alt="Download here: Soundboard.exe for Windows 10 and 11"></a>
 
 ![Main window with sound tiles, categories and volume controls](images/main.png)
 
@@ -57,3 +57,7 @@ See [Lizenzen.txt](Lizenzen.txt) for the licenses.
 
 - Only play and share sounds you have the rights to use, and follow the rules of the game you are playing.
 - This is a private hobby project. It is not affiliated with Valve, Steam, Discord or VB-Audio.
+
+<br>
+
+<p align="center"><a href="https://claude.com/claude-code">Made with Claude</a>&nbsp;<img src="https://cdn.simpleicons.org/claude/D97757" width="16" height="16" align="center" alt="Claude logo"></p>
