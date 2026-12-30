@@ -60,4 +60,4 @@ See [Lizenzen.txt](Lizenzen.txt) for the licenses.
 
 <br>
 
-<p align="center"><a href="https://claude.com/claude-code">Made with Claude</a>&nbsp;<img src="https://cdn.simpleicons.org/claude/D97757" width="16" height="16" align="center" alt="Claude logo"></p>
+<p align="center"><a href="https://claude.com/claude-code">Made with Claude</a>&nbsp;<img src="https://cdn.simpleicons.org/claude/D97757" width="16" height="16" alt="Claude logo"></p>
